@@ -1,4 +1,3 @@
-# Fixperts
 ## Problem
 
 ## Solution
